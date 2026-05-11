@@ -1,20 +1,143 @@
-<<<<<<< HEAD
-# React + Vite
+# TourMitra – Travel Booking Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+TourMitra is a modern travel booking web application inspired by platforms like MakeMyTrip. The application provides multiple travel-related services in one place, including flights, hotels, buses, trains, villas, holiday packages, tours, visa services, insurance, cruise booking, forex, and cab booking.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The project is built using React and React Router with a clean UI and scalable component-based architecture.
 
-## React Compiler
+# Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Flight Booking
+* Hotel Booking
+* Train Booking
+* Bus Booking
+* Villas & Resorts
+* Holiday Packages
+* Tour Packages
+* Cab Booking
+* Visa Services
+* Travel Insurance
+* Cruise Booking
+* Forex Services
+* User Authentication
+* My Bookings Section
+* Responsive Design
+* Dynamic Routing
+* Modern UI
 
-## Expanding the ESLint configuration
+# Tech Stack
+## Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Aureo-Travel-Website
->>>>>>> 8068c268fc313cc8da9c167656173a6af1985ed8
+* React.js
+* React Router DOM
+* Tailwind CSS
+* JavaScript (ES6+)
+  
+# Project Structure
+
+src/
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── Hero.jsx
+ │    ├── Destinations.jsx
+ │    ├── Flights.jsx
+ │    ├── Hotels.jsx
+ │    ├── Train.jsx
+ │    ├── Bus.jsx
+ │    ├── Villas.jsx
+ │    ├── HolidayPackages.jsx
+ │    ├── Cabs.jsx
+ │    ├── Tours.jsx
+ │    ├── Forex.jsx
+ │    ├── Insurance.jsx
+ │    ├── Cruise.jsx
+ │    ├── Visa.jsx
+ │    ├── Footer.jsx
+ │    └── Auth.jsx
+ │
+ ├── App.js
+ ├── main.jsx
+ └── index.css
+
+# Available Routes
+
+| Route        | Description        |
+| ------------ | ------------------ |
+| /            | Home Page          |
+| /flights     | Flights Booking    |
+| /hotels      | Hotels Booking     |
+| /trains      | Train Booking      |
+| /bus         | Bus Booking        |
+| /villas      | Villas Booking     |
+| /packages    | Holiday Packages   |
+| /cabs        | Cab Booking        |
+| /tours       | Tours Services     |
+| /forex       | Forex Services     |
+| /insurance   | Insurance Services |
+| /cruise      | Cruise Booking     |
+| /visa        | Visa Services      |
+| /my-bookings | User Bookings      |
+| /auth        | Login/Register     |
+
+---
+
+# Future Improvements
+
+* Payment Gateway Integration
+* JWT Authentication
+* Backend Integration
+* Admin Dashboard
+* Real-time Booking APIs
+* Search & Filter System
+* Dark/Light Theme
+* Email Notifications
+* Booking History
+* Wishlist Feature
+
+# Performance Optimizations
+
+* Lazy Loading
+* Code Splitting
+* Optimized Routing
+* Responsive Layout
+* Reusable Components
+
+# Screenshots
+
+Add your project screenshots here.
+
+```bash
+screenshots/home.png
+screenshots/flights.png
+screenshots/hotels.png
+
+# Deployment
+
+## Deploy to GitHub Pages / Vercel / Netlify
+
+Recommended Platforms:
+
+* Vercel
+* Netlify
+* GitHub Pages
+
+# Author
+
+## Mohd Shadav
+
+* Frontend Developer
+* Java & React Enthusiast
+* Passionate About Building Modern Web Applications
+
+GitHub:
+
+[https://github.com/MohdShadav](https://github.com/MohdShadav)
+
+# License
+
+This project is open-source and available under the MIT License.
+
+# Support
+
+If you like this project, give it a ⭐ on GitHub.
